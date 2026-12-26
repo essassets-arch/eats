@@ -1,0 +1,11 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Serve existing files and directories directly (JS, CSS, fonts, images, video)
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # Fallback all SPA client routes to index.html inside this directory (/enr/ or /)
+  RewriteRule ^ index.html [L]
+</IfModule>

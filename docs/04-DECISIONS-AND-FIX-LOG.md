@@ -1,0 +1,19 @@
+# 04 — Architectural Decisions & Fix Log
+
+## ADRs
+- **ADR-001 (React + Vite + GSAP Stack):** Selected React 19 + TypeScript + Vite + GSAP npm modules per user confirmation, giving clean modular maintainability while preserving 100% visual and motion parity with `stone-sip-roaster.webflow.io`.
+- **ADR-002 (100% Local Asset & Font Hosting):** Downloaded all 121 Webflow CDN assets into `public/assets/` and installed `@fontsource/manrope` and `@fontsource/great-vibes` so the project boots offline with zero external CDN dependencies.
+- **ADR-003 (Integer-Cent Cart Accounting):** Cart pricing uses integer minor units (`priceCents`: `3300`, `2300`) to avoid floating-point rounding drift.
+- **ADR-004 (Scoped GSAP Lifecycle):** All route animations run inside `gsap.context()` with automatic `.revert()` cleanup on unmount and `prefers-reduced-motion` safety fallback.
+
+## Fix Log
+- **2026-12-16 — Asset Sync Regex Parentheses Fix:** Initial asset extraction regex truncated URLs containing parentheses (`file%2520(11).svg.svg`, `svgexport-9%20(2).svg`) and comma-delimited video attributes. Fixed URL extraction to download all 121 assets with 0 failures.
+- **2026-12-16 — Full Makhana Craft Brand Transformation:** Rebranded entire storefront to **Makhana Craft** priced in INR (`₹ 149 – ₹ 199`, integer paise `pricePaise`) with 6 Indian Bestseller flavors (*Peri Peri, Himalayan Pink Salt, Cream & Onion, Pudina Mint, Tangy Tomato, Cheese & Herbs*), 20 custom studio Makhana photographs + precision linear-fitted transparent PNG pouch cutouts, custom pouch cart icons, Mithila heritage timeline, real Makhana reviews/FAQs/blog articles, and CSS overrides eliminating all cold-brew background images.
+- **2026-12-16 — Visual Polish & Eats nRoots™ Logo Integration (`ENR LOGO-01.png`):**
+  - Replaced `<img src="...logo-*.svg">` with `BrandWordmark.tsx` rendering tightly trimmed transparent variants of the user's `D:\eats\ENR LOGO-01.png` (**Eats nRoots™**): `enr-logo.png` (original forest green for light cream Navbar & Comparison Table), `enr-logo-light.png` (`#fefee8` cream for dark brown Footer & Contact dark hero Navbar), and `enr-favicon.png` (`128×128` tab/Apple touch icon), plus inline DOM `CurvedArchEmblem` in `Yusuke Din` for PDP Section 3.
+  - Upgraded transparent studio cutouts for `hero-pouch-bowl.png` (Sobel-guarded adaptive BFS preserving ceramic rim & seeds), `footer-hand-pouch.png` (fitted linear dark-band wall lock protecting cream pouch label), `pouring-hand-makhana.png` (interior cream pool removal), `makhana-variety-box.png`, and 2px edge-matte erosion on all 6 pouches.
+  - Fixed `/home-02` 3-pouch hero stacking (`z-index: 10` on `.hero-cans-container._02`, bounded `.splash-home-02-holder` at `z-index: 1`, tighter top margin so pouches peek cleanly into `1440×900` initial viewport) and Home 01 Section 6 pouring-hand spacing so pouch clears `Learn More` CTA above and `WE ROAST MAKHANA THE RIGHT WAY.` below.
+- **2026-12-16 — Realistic 1080p Full-Bleed Makhana Hero Banner Video (`hero-makhana-banner.mp4`):**
+  - Generated 8s `16:9` `1080p` slow-motion commercial food film via Google Flow (`Veo 3.1 - Lite` on `jonthedon0706@gmail.com` ULTRA, Visible Watermark OFF, natural acoustic Foley ambience, zero text/logos) showing jumbo puffed roasted makhana cascading into a stoneware ceramic bowl surrounded by Kashmiri red chilies, Himalayan pink salt crystals, fresh mint, and drifting terracotta peri-peri spice mist.
+  - Wired into Homepage (`/`) Section 1 as a full-bleed looping autoplay Hero Banner video with warm espresso contrast scrim, cream `#fefee8` light Navbar (`Eats nRoots™` logo + frosted glass controls), high-contrast `Shop Now` CTA, accessible Play/Pause & Mute/Unmute cinema controls, and `prefers-reduced-motion` safety.
+  - Fixed `CurvedArchEmblem` SVG `viewBox="0 0 800 250"` (`d="M 55,228 A 345,142 0 0,1 745,228"`) so `DISCOVER EATS NROOTS` renders completely unclipped on `/product/:slug`.

@@ -1,0 +1,2280 @@
+/* ==========================================================================
+   Stone Sip Roasters — Grid Areas, Interactive Transitions, Marquees & A11y
+   ========================================================================== */
+
+/* Prevent page-level horizontal scroll while keeping position:sticky intact */
+html,
+body {
+  overflow-x: clip;
+}
+
+/* Override coffee background photos from base stylesheet with Eats nRoots lifestyle photography */
+.section.contact-us-hero {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.22), rgba(0, 0, 0, 0.22)),
+    url("/assets/makhana/lifestyle-friends-makhana.jpg");
+  background-position: 50%;
+  background-size: cover;
+}
+
+.two-women-product-page {
+  background-image: url("/assets/makhana/lifestyle-friends-makhana.jpg");
+  background-position: 50%;
+  background-size: cover;
+}
+
+/* Ensure transparent Makhana pouches, hero bowl, pouring hand & bursts render uncut */
+.image-wrapper.can-product img,
+.image-wrapper.can-product._02 img,
+.image-wrapper.coffee-splash img,
+.image-wrapper.coffee-splash._02 img,
+.product-image-container .product-image,
+.product-image-container .product-image-splash,
+.cart-thumbail-image-wrapper .cart-thumbail,
+.image-wrapper.hero-can .hero-image,
+.image-wrapper.hand-can-footer img,
+.image-wrapper.product-page-intro img,
+.image-wrapper.subscribe-box img {
+  object-fit: contain !important;
+}
+
+.image-wrapper.hero-can .hero-image {
+  max-height: 36rem;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 0;
+}
+
+/* Eats nRoots Brand Logo & Inline Curved Arch */
+.ss-brand-wordmark {
+  display: block;
+  object-fit: contain;
+}
+
+.nav-logo.ss-brand-wordmark {
+  width: auto;
+  height: 3.55rem;
+  max-width: 9.5rem;
+}
+
+.nav-logo.ss-brand-wordmark.ss-logo-light {
+  filter: drop-shadow(0 2px 8px rgba(32, 18, 12, 0.45));
+}
+
+.footer-logo.ss-brand-wordmark {
+  width: auto;
+  max-width: 17.5rem;
+  height: auto;
+  max-height: 9.75rem;
+}
+
+.fact-logo-image.ss-brand-wordmark {
+  width: auto;
+  max-width: 7.5rem;
+  max-height: 4.1rem;
+}
+
+.curved-image-wrapper {
+  max-width: 44rem;
+  width: 100%;
+  overflow: visible;
+}
+
+.ss-curved-arch-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Home 02 Hero — 3 Makhana Pouches cleanly IN FRONT of spice burst & visible in initial 1440x900 viewport */
+.container.home-hero-02 {
+  padding-top: 2.5rem;
+}
+
+.home-02-hero-splash-container {
+  margin-top: 2.25rem;
+  min-height: 24rem;
+}
+
+.hero-cans-container._02 {
+  z-index: 10;
+  bottom: 18%;
+}
+
+.hero-cans-container._02 .image-wrapper img {
+  filter: drop-shadow(0 18px 26px rgba(66, 41, 34, 0.22));
+}
+
+.hero-cans-container._02 .image-wrapper.home-hero-can-01 {
+  z-index: 12;
+  max-width: 14rem;
+}
+
+.hero-cans-container._02 .image-wrapper.home-hero-can-02,
+.hero-cans-container._02 .image-wrapper.home-hero-can-03 {
+  z-index: 11;
+  max-width: 13rem;
+}
+
+.splash-home-02-holder {
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+  width: 100%;
+  max-width: 56rem;
+  margin-left: auto;
+  margin-right: auto;
+  pointer-events: none;
+}
+
+@media screen and (min-width: 1440px) {
+  .home-02-hero-splash-container {
+    margin-top: 2.75rem;
+  }
+
+  .hero-cans-container._02 {
+    bottom: 20%;
+  }
+
+  .hero-cans-container._02 .image-wrapper.home-hero-can-01 {
+    max-width: 15.5rem;
+  }
+
+  .hero-cans-container._02 .image-wrapper.home-hero-can-02,
+  .hero-cans-container._02 .image-wrapper.home-hero-can-03 {
+    max-width: 14.25rem;
+  }
+}
+
+@media screen and (max-width: 991px) {
+  .home-02-hero-splash-container {
+    margin-top: 4.5rem;
+    min-height: 18rem;
+  }
+
+  .splash-home-02-holder {
+    transform: none;
+    max-width: 34rem;
+  }
+
+  .hero-cans-container._02 .image-wrapper.home-hero-can-01,
+  .hero-cans-container._02 .image-wrapper.home-hero-can-02,
+  .hero-cans-container._02 .image-wrapper.home-hero-can-03 {
+    max-width: 9.5rem;
+  }
+}
+
+@media screen and (max-width: 479px) {
+  .nav-logo.ss-brand-wordmark {
+    width: auto;
+    height: 2.85rem;
+    max-width: 7.5rem;
+  }
+
+  .footer-logo.ss-brand-wordmark {
+    max-width: 13.5rem;
+    max-height: 7.5rem;
+  }
+
+  .home-02-hero-splash-container {
+    margin-top: 3.25rem;
+    min-height: 14rem;
+  }
+
+  .hero-cans-container._02 {
+    bottom: 22%;
+  }
+
+  .hero-cans-container._02 .image-wrapper.home-hero-can-01,
+  .hero-cans-container._02 .image-wrapper.home-hero-can-02,
+  .hero-cans-container._02 .image-wrapper.home-hero-can-03 {
+    max-width: 6.5rem;
+  }
+}
+
+/* ==========================================================================
+   Home 01 Section 6 — Redesigned Editorial Roasting Craft & Purity Bento
+   ========================================================================== */
+.ss-craft-band {
+  background-color: #fefee8;
+}
+
+.container.ss-craft-section {
+  width: 100%;
+  max-width: 77.5rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 6.5rem 2rem;
+}
+
+/* Top Asymmetric Editorial Header */
+.ss-craft-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  column-gap: 4rem;
+  row-gap: 2rem;
+  align-items: end;
+  padding-bottom: 3rem;
+  margin-bottom: 3rem;
+  border-bottom: 1px solid rgba(66, 41, 34, 0.14);
+}
+
+.ss-craft-header-left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.ss-craft-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-family: Manrope, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #243918;
+}
+
+.ss-craft-kicker-line {
+  width: 2rem;
+  height: 2px;
+  background-color: #c65d28;
+  border-radius: 999px;
+}
+
+.ss-craft-h2 {
+  margin: 0;
+  text-align: left;
+  font-size: clamp(2.85rem, 5.2vw, 4.75rem);
+  line-height: 0.94;
+  color: #422922;
+}
+
+.ss-craft-header-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.85rem;
+}
+
+.ss-craft-h3 {
+  margin: 0;
+  font-family: Manrope, sans-serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  text-transform: none;
+  color: #243918;
+}
+
+.ss-craft-lead {
+  margin: 0;
+  font-size: 1.02rem;
+  line-height: 1.65;
+  color: rgba(66, 41, 34, 0.86);
+  max-width: 34rem;
+}
+
+.ss-craft-cta {
+  margin-top: 0.65rem;
+}
+
+/* Lower 2-Panel Asymmetric Bento */
+.ss-craft-bento {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: 1.75rem;
+  align-items: stretch;
+}
+
+/* Left Panel: Warm Radial Craft Stage */
+.ss-craft-stage {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: 24px;
+  border: 1px solid rgba(66, 41, 34, 0.12);
+  background: radial-gradient(circle at 50% 42%, #fffdf4 0%, #f5eddf 62%, #eadcc6 100%);
+  padding: 2rem 1.75rem 1.5rem;
+  overflow: hidden;
+  gap: 1.5rem;
+}
+
+.ss-craft-stage-media {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 18rem;
+}
+
+.ss-craft-image {
+  display: block;
+  width: 100%;
+  max-width: 29rem;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 18px 26px rgba(66, 41, 34, 0.15));
+}
+
+.ss-craft-metrics {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr auto 1fr;
+  align-items: center;
+  gap: 0.75rem;
+  background-color: #422922;
+  color: #fefee8;
+  border-radius: 16px;
+  padding: 1rem 1.25rem;
+}
+
+.ss-craft-metric {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.2rem;
+}
+
+.ss-craft-metric-val {
+  font-family: "Yusuke Din", Arial, sans-serif;
+  font-size: 1.55rem;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  color: #fefee8;
+}
+
+.ss-craft-metric-label {
+  font-family: Manrope, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: #e0c699;
+  line-height: 1.25;
+}
+
+.ss-craft-metric-sep {
+  width: 1px;
+  height: 2rem;
+  background-color: rgba(254, 254, 232, 0.18);
+}
+
+/* Right Panel: 2 Positive Cards + 1 Espresso Exclusions Ledger */
+.ss-craft-proof-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  justify-content: space-between;
+}
+
+.ss-craft-positives {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  flex: 1;
+}
+
+.ss-craft-pos-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 0.85rem;
+  background-color: #fffef5;
+  border: 1px solid rgba(36, 57, 24, 0.16);
+  border-radius: 20px;
+  padding: 1.75rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.ss-craft-pos-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(36, 57, 24, 0.35);
+  box-shadow: 0 14px 28px rgba(66, 41, 34, 0.08);
+}
+
+.ss-craft-pos-badge {
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  background-color: #243918;
+  color: #fefee8;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.ss-craft-pos-title {
+  margin: 0;
+  font-family: "Yusuke Din", Arial, sans-serif;
+  font-size: 1.65rem;
+  font-weight: 500;
+  line-height: 1.02;
+  letter-spacing: 0.015em;
+  text-transform: uppercase;
+  color: #422922;
+}
+
+.ss-craft-pos-desc {
+  margin: 0;
+  font-family: Manrope, sans-serif;
+  font-size: 0.93rem;
+  line-height: 1.55;
+  color: rgba(66, 41, 34, 0.8);
+}
+
+/* Deep Espresso 3-Column Exclusions Ledger */
+.ss-craft-exclusions {
+  background-color: #422922;
+  color: #fefee8;
+  border-radius: 22px;
+  padding: 1.85rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+}
+
+.ss-craft-excl-eyebrow {
+  font-family: Manrope, sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #e0c699;
+}
+
+.ss-craft-excl-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.ss-craft-excl-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  position: relative;
+}
+
+.ss-craft-excl-item:not(:first-child) {
+  padding-left: 1.5rem;
+  border-left: 1px solid rgba(254, 254, 232, 0.14);
+}
+
+.ss-craft-excl-head {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.ss-craft-excl-badge {
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  background-color: rgba(198, 93, 40, 0.22);
+  border: 1px solid rgba(224, 198, 153, 0.45);
+  color: #e0c699;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.ss-craft-excl-title {
+  font-family: "Yusuke Din", Arial, sans-serif;
+  font-size: 1.25rem;
+  letter-spacing: 0.02em;
+  line-height: 1.05;
+  text-transform: uppercase;
+  color: #fefee8;
+}
+
+.ss-craft-excl-desc {
+  margin: 0;
+  font-family: Manrope, sans-serif;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: rgba(254, 254, 232, 0.76);
+}
+
+@media screen and (max-width: 991px) {
+  .container.ss-craft-section {
+    padding: 4.5rem 1.5rem;
+  }
+
+  .ss-craft-header {
+    grid-template-columns: 1fr;
+    padding-bottom: 2.25rem;
+    margin-bottom: 2.25rem;
+  }
+
+  .ss-craft-bento {
+    grid-template-columns: 1fr;
+  }
+
+  .ss-craft-stage-media {
+    min-height: 15rem;
+  }
+}
+
+@media screen and (max-width: 640px) {
+  .container.ss-craft-section {
+    padding: 3.5rem 1rem;
+  }
+
+  .ss-craft-positives {
+    grid-template-columns: 1fr;
+  }
+
+  .ss-craft-excl-grid {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .ss-craft-excl-item:not(:first-child) {
+    padding-left: 0;
+    padding-top: 1.25rem;
+    border-left: none;
+    border-top: 1px solid rgba(254, 254, 232, 0.14);
+  }
+
+  .ss-craft-metrics {
+    padding: 0.85rem 0.75rem;
+    gap: 0.4rem;
+  }
+
+  .ss-craft-metric-val {
+    font-size: 1.3rem;
+  }
+
+  .ss-craft-exclusions {
+    padding: 1.5rem 1.35rem;
+  }
+}
+
+.image-wrapper.can-product {
+  padding: 0.75rem 1.25rem;
+}
+
+.image-wrapper.can-product._02 {
+  padding: 0.5rem 1.5rem;
+}
+
+.flavor-can-box .flavor-can {
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.coffee-bean-contaner img {
+  object-fit: contain;
+  filter: drop-shadow(0 8px 14px rgba(66, 41, 34, 0.14));
+}
+
+.pdp-tasting-note {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #422922;
+  opacity: 0.88;
+  margin-top: 0.5rem;
+  margin-bottom: 0;
+  max-width: 30rem;
+}
+
+.pdp-weight-pill {
+  display: inline-block;
+  margin-left: 0.75rem;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  border: 1px solid #42292244;
+  background-color: #f9f0e3;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #422922;
+  vertical-align: middle;
+}
+
+/* Keep navbar cleanly above floating decorative elements & full-bleed hero video */
+.navigation.w-nav {
+  z-index: 900;
+}
+
+/* Light navbar readability over full-bleed dark/video heroes (/ and /contact) */
+.navigation.ss-nav-light .navigation-dropdown-toggle {
+  background-color: rgba(34, 20, 14, 0.56);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(254, 254, 232, 0.36);
+  color: #fefee8;
+}
+
+.navigation.ss-nav-light .navigation-dropdown-toggle:hover {
+  background-color: rgba(66, 41, 34, 0.85);
+}
+
+.navigation.ss-nav-light .menu-button-02 {
+  background-color: rgba(34, 20, 14, 0.56);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(254, 254, 232, 0.36);
+  color: #fefee8;
+}
+
+.navigation.ss-nav-light .button-main-holder.nav,
+.navigation.ss-nav-light .circle-container._01.nav,
+.navigation.ss-nav-light .circle-container._02.nav {
+  background-color: #fefee8;
+  color: #422922;
+}
+
+.navigation.ss-nav-light .button-main-holder.nav .button-text {
+  color: #422922;
+}
+
+.navigation.ss-nav-light .circle-container._01.nav img,
+.navigation.ss-nav-light .circle-container._02.nav img {
+  filter: invert(1) brightness(0.26);
+}
+
+/* ==========================================================================
+   Full-Bleed Cinematic Makhana Hero Banner Video (Homepage /)
+   ========================================================================== */
+.ss-hero-video-section {
+  position: relative;
+  width: 100%;
+  min-height: min(92vh, 880px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #241711;
+  overflow: hidden;
+}
+
+.ss-hero-video-el {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 54%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.ss-hero-video-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    linear-gradient(180deg,
+      rgba(26, 15, 10, 0.64) 0%,
+      rgba(26, 15, 10, 0.28) 38%,
+      rgba(26, 15, 10, 0.34) 68%,
+      rgba(36, 22, 16, 0.78) 100%),
+    radial-gradient(ellipse 72% 62% at 50% 46%,
+      rgba(26, 15, 10, 0.44) 0%,
+      rgba(26, 15, 10, 0.08) 72%);
+}
+
+.container.home-hero.ss-hero-video-content {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  max-width: 72rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 8.5rem 2rem 6.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.content-wrapper.home-hero.ss-hero-video-inner {
+  gap: 1rem;
+  max-width: 56rem;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.ss-hero-stars {
+  background-color: rgba(30, 17, 11, 0.56);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(254, 254, 232, 0.24);
+  border-radius: 999px;
+  padding: 0.4rem 1.05rem;
+}
+
+.ss-hero-stars .text-block {
+  color: #fefee8;
+}
+
+.ss-hero-video-h1 {
+  color: #fefee8 !important;
+  text-shadow: 0 6px 28px rgba(22, 12, 8, 0.45);
+}
+
+.ss-hero-video-sub .paragraph {
+  color: #f9f0e3;
+  font-size: 1.15rem;
+  font-weight: 500;
+  text-shadow: 0 2px 14px rgba(22, 12, 8, 0.55);
+}
+
+.ss-hero-video-section .button-main-holder,
+.ss-hero-video-section .circle-container._01,
+.ss-hero-video-section .circle-container._02 {
+  background-color: #fefee8;
+  color: #422922;
+}
+
+.ss-hero-video-section .button-main-holder .button-text {
+  color: #422922;
+}
+
+.ss-hero-video-section .circle-container._01 img,
+.ss-hero-video-section .circle-container._02 img {
+  filter: invert(1) brightness(0.26);
+}
+
+.ss-hero-video-section .button-container:hover .button-main-holder,
+.ss-hero-video-section .button-container:hover .circle-container._01,
+.ss-hero-video-section .button-container:hover .circle-container._02 {
+  background-color: #e0c699;
+}
+
+/* Bottom-right accessible video cinema controls */
+.ss-hero-video-controls {
+  position: absolute;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.ss-hero-ctrl-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  border: 1px solid rgba(254, 254, 232, 0.36);
+  background-color: rgba(30, 17, 11, 0.62);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: #fefee8;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.ss-hero-ctrl-btn:hover {
+  background-color: rgba(66, 41, 34, 0.9);
+  transform: scale(1.05);
+}
+
+.ss-hero-ctrl-btn:focus-visible {
+  outline: 2px solid #fefee8;
+  outline-offset: 2px;
+}
+
+@media screen and (max-width: 767px) {
+  .ss-hero-video-section {
+    min-height: 78svh;
+  }
+
+  .container.home-hero.ss-hero-video-content {
+    padding: 7.5rem 1.25rem 5.5rem;
+  }
+
+  .ss-hero-video-controls {
+    right: 1rem;
+    bottom: 1rem;
+  }
+}
+
+/* Home 01 Section 4 — Direct Full-Width 3-Column Product Showcase (No Left Editorial Photo) */
+.content-wrapper.home-product._02.ss-direct-products-wrap {
+  display: block;
+  width: 100%;
+}
+
+.column.drinks-right.ss-direct-products-col {
+  width: 100%;
+  max-width: 100%;
+}
+
+.collection-list.product-home.ss-direct-products {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-column-gap: 1.5rem;
+  grid-row-gap: 1.5rem;
+}
+
+@media screen and (max-width: 991px) {
+  .collection-list.product-home.ss-direct-products {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media screen and (max-width: 479px) {
+  .collection-list.product-home.ss-direct-products {
+    grid-template-columns: 1fr;
+    grid-row-gap: 2rem;
+  }
+}
+
+/* ==========================================================================
+   Proper E-Commerce Cart Icons, Direct Add-to-Cart Controls & Cart Drawer UX
+   ========================================================================== */
+
+/* Navbar Shopping Cart Button + Crisp Counter Pill */
+.ss-nav-cart-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.45rem 0.7rem;
+  border-radius: 999px;
+  color: #422922;
+  background-color: rgba(66, 41, 34, 0.08);
+  border: 1px solid rgba(66, 41, 34, 0.16);
+  transition: background-color 0.2s ease, transform 0.18s ease;
+}
+
+.ss-nav-cart-btn:hover {
+  background-color: rgba(66, 41, 34, 0.15);
+  transform: translateY(-1px);
+}
+
+.ss-nav-cart-btn.ss-cart-light {
+  color: #fefee8;
+  background-color: rgba(34, 20, 14, 0.56);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(254, 254, 232, 0.36);
+}
+
+.ss-nav-cart-btn.ss-cart-light:hover {
+  background-color: rgba(66, 41, 34, 0.88);
+}
+
+.ss-nav-cart-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cart-quantity.ss-nav-cart-badge {
+  position: static;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.4rem;
+  height: 1.4rem;
+  padding: 0 0.35rem;
+  margin-left: 0;
+  border-radius: 999px;
+  font-family: Manrope, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1;
+  background-color: #422922;
+  color: #fefee8;
+}
+
+.ss-nav-cart-btn.ss-cart-light .cart-quantity.ss-nav-cart-badge {
+  background-color: #fefee8;
+  color: #422922;
+}
+
+.cart-quantity.ss-nav-cart-badge.ss-has-items {
+  background-color: #244019;
+  color: #fefee8;
+}
+
+.ss-nav-cart-btn.ss-cart-light .cart-quantity.ss-nav-cart-badge.ss-has-items {
+  background-color: #e0c699;
+  color: #2b1812;
+}
+
+/* Product Card — Direct Add to Cart Bar & Live Quantity Stepper */
+.ss-product-card-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.ss-product-title-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.ss-product-weight-meta {
+  font-family: Manrope, sans-serif;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #422922;
+  opacity: 0.72;
+}
+
+.ss-card-cart-bar {
+  margin-top: 0.85rem;
+}
+
+.ss-card-add-btn {
+  width: 100%;
+  min-height: 46px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 0.65rem 1.1rem;
+  border-radius: 999px;
+  border: 1.5px solid #422922;
+  background-color: #422922;
+  color: #fefee8;
+  font-family: Manrope, sans-serif;
+  font-size: 0.92rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.16s ease;
+}
+
+.ss-card-add-btn:hover {
+  background-color: #244019;
+  border-color: #244019;
+  transform: translateY(-1px);
+}
+
+.ss-card-add-btn.ss-added {
+  background-color: #244019;
+  border-color: #244019;
+}
+
+.ss-card-in-cart-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  width: 100%;
+}
+
+.ss-qty-stepper {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 999px;
+  border: 1.5px solid #422922;
+  background-color: #f9f0e3;
+  color: #422922;
+  height: 46px;
+  min-width: 7.5rem;
+  padding: 0 0.25rem;
+}
+
+.ss-stepper-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  border: none;
+  background: transparent;
+  color: #422922;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.16s ease;
+}
+
+.ss-stepper-btn:hover {
+  background-color: rgba(66, 41, 34, 0.12);
+}
+
+.ss-stepper-value {
+  min-width: 1.6rem;
+  text-align: center;
+  font-family: Manrope, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #422922;
+}
+
+.ss-card-view-cart-btn {
+  flex: 1;
+  min-height: 46px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.55rem 0.9rem;
+  border-radius: 999px;
+  border: 1.5px solid #244019;
+  background-color: #244019;
+  color: #fefee8;
+  font-family: Manrope, sans-serif;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.ss-card-view-cart-btn:hover {
+  background-color: #422922;
+  border-color: #422922;
+}
+
+/* Flavor Slider Quick Add-to-Cart Bar (/home-02 & PDP slider) */
+.ss-slider-card-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.ss-slider-cart-bar {
+  display: flex;
+  justify-content: center;
+}
+
+.ss-slider-add-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0.55rem 1.35rem;
+  border-radius: 999px;
+  border: 1.5px solid #422922;
+  background-color: #422922;
+  color: #fefee8;
+  font-family: Manrope, sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.16s ease;
+}
+
+.ss-slider-add-btn:hover {
+  background-color: #244019;
+  border-color: #244019;
+  transform: translateY(-1px);
+}
+
+.ss-slider-in-cart {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.ss-stepper-compact {
+  height: 42px;
+  min-width: 6.8rem;
+}
+
+.ss-slider-view-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 42px;
+  padding: 0 1rem;
+  border-radius: 999px;
+  border: none;
+  background-color: #244019;
+  color: #fefee8;
+  font-family: Manrope, sans-serif;
+  font-size: 0.86rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* PDP Tabs with Icons, Tactile Stepper & Add-to-Cart Icon Button */
+.ss-tab-with-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+}
+
+.ss-pdp-qty-stepper {
+  display: inline-flex;
+  align-items: center;
+  border: 1.5px solid #422922;
+  border-radius: 999px;
+  background-color: #f9f0e3;
+  padding: 0 0.25rem;
+  min-height: 52px;
+}
+
+.ss-pdp-qty-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 999px;
+  border: none;
+  background: transparent;
+  color: #422922;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.16s ease;
+}
+
+.ss-pdp-qty-btn:hover:not(:disabled) {
+  background-color: rgba(66, 41, 34, 0.12);
+}
+
+.ss-pdp-qty-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.quantity-number.ss-pdp-qty-input {
+  width: 2.75rem;
+  min-width: 2.75rem;
+  height: auto;
+  border: none;
+  background: transparent;
+  text-align: center;
+  padding: 0;
+  margin: 0;
+  font-weight: 700;
+  color: #422922;
+  -moz-appearance: textfield;
+}
+
+.quantity-number.ss-pdp-qty-input::-webkit-inner-spin-button,
+.quantity-number.ss-pdp-qty-input::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.ss-pdp-add-btn {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+}
+
+/* Cart Drawer Enhanced Header, Free Delivery Bar, Stepper & Empty State */
+.ss-cart-header-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.ss-cart-header-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.5rem;
+  height: 1.5rem;
+  padding: 0 0.4rem;
+  border-radius: 999px;
+  background-color: #e0c699;
+  color: #422922;
+  font-family: Manrope, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.ss-cart-shipping-bar {
+  padding: 0.85rem 1.25rem;
+  background-color: #f5eddf;
+  border-bottom: 1px solid #e0c699;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.ss-cart-shipping-text {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: Manrope, sans-serif;
+  font-size: 0.84rem;
+  color: #422922;
+}
+
+.ss-cart-shipping-track {
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  background-color: rgba(66, 41, 34, 0.14);
+  overflow: hidden;
+}
+
+.ss-cart-shipping-fill {
+  height: 100%;
+  border-radius: 999px;
+  background-color: #244019;
+  transition: width 0.3s ease;
+}
+
+.ss-cart-item-row {
+  align-items: flex-start;
+  gap: 0.85rem;
+}
+
+.ss-cart-item-pricing {
+  display: flex;
+  align-items: baseline;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.ss-cart-unit-price {
+  font-family: Manrope, sans-serif;
+  font-size: 0.78rem;
+  color: #422922;
+  opacity: 0.68;
+}
+
+.ss-cart-item-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  margin-top: 0.55rem;
+  width: 100%;
+}
+
+.ss-stepper-drawer {
+  height: 36px;
+  min-width: 6.2rem;
+  border-width: 1px;
+}
+
+.ss-stepper-drawer .ss-stepper-btn {
+  width: 30px;
+  height: 30px;
+}
+
+.ss-drawer-qty-input {
+  width: 2.2rem !important;
+  min-width: 2.2rem !important;
+  height: 28px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  background: transparent !important;
+  text-align: center;
+  font-weight: 700;
+  font-size: 0.88rem;
+  color: #422922;
+  -moz-appearance: textfield;
+}
+
+.ss-drawer-qty-input::-webkit-inner-spin-button,
+.ss-drawer-qty-input::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.ss-cart-remove-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: #8b3324;
+  padding: 0.3rem 0.45rem;
+  border-radius: 6px;
+  transition: background-color 0.16s ease;
+}
+
+.ss-cart-remove-btn:hover {
+  background-color: rgba(139, 51, 36, 0.1);
+}
+
+.ss-cart-remove-btn .remove-text {
+  color: #8b3324;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.ss-btn-with-icon {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+}
+
+.ss-checkout-check-icon {
+  color: #244019;
+  display: flex;
+  justify-content: center;
+}
+
+.ss-cart-empty-state {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 0.75rem;
+  padding: 3rem 1.75rem;
+}
+
+.ss-cart-empty-icon {
+  width: 68px;
+  height: 68px;
+  border-radius: 999px;
+  background-color: #f5eddf;
+  border: 1px solid #e0c699;
+  color: #422922;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ss-cart-empty-title {
+  font-family: "Yusuke Din", Arial, sans-serif;
+  font-size: 1.55rem;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: #422922;
+}
+
+.ss-cart-empty-sub {
+  font-family: Manrope, sans-serif;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: #422922;
+  opacity: 0.78;
+  max-width: 18rem;
+  margin: 0;
+}
+
+.ss-cart-empty-cta {
+  margin-top: 0.35rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.65rem 1.35rem;
+  border-radius: 999px;
+  background-color: #422922;
+  color: #fefee8;
+  font-family: Manrope, sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.ss-cart-empty-cta:hover {
+  background-color: #244019;
+}
+
+/* Crisp keyboard focus rings */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+[role="button"]:focus-visible {
+  outline: 2px solid #422922;
+  outline-offset: 2px;
+}
+
+.section.brown a:focus-visible,
+.section.brown button:focus-visible,
+.navigation-dropdown-card a:focus-visible {
+  outline-color: #fefee8;
+}
+
+/* --------------------------------------------------------------------------
+   Exact Webflow Grid-Area Replacements (replaces #w-node-* rules cleanly)
+   -------------------------------------------------------------------------- */
+
+/* Home 01 — Press Logos */
+.ss-grid-logo-cell {
+  place-self: stretch center;
+}
+
+/* Home 01 — Section 3: COLD BREW WITHOUT ANY COMPROMISE */
+.ss-grid-home-intro {
+  grid-area: 1 / 3 / 2 / 10;
+}
+
+/* Home 01 — Section 4: Drink Lineup Header */
+.ss-grid-home-products-title {
+  grid-area: 1 / 1 / 2 / 10;
+}
+
+.ss-grid-home-products-cta {
+  align-self: end;
+  justify-self: end;
+}
+
+/* Home 01 — Section 5: Reviews Header */
+.ss-grid-home-reviews {
+  grid-area: 1 / 1 / 2 / 10;
+}
+
+/* Home 01 — Section 6: DELICIOUS COLD BREW MADE FOR EVERYDAY */
+.ss-grid-home-hand-can {
+  grid-area: 1 / 6 / 2 / 11;
+}
+
+/* Home 01 — Section 8: Social Marquee Header */
+.ss-grid-home-marquee-title {
+  grid-area: 1 / 1 / 2 / 9;
+}
+
+.ss-grid-home-marquee-social {
+  grid-area: 1 / 9 / 2 / 11;
+  place-self: end;
+}
+
+/* Home 02 — Section 2: What is Stone Sip Roasters + 4 Melting Drip Blobs */
+.ss-grid-home02-intro {
+  grid-area: 1 / 2 / 2 / 10;
+}
+
+/* Shared Slider Headers (Home 02 Flavor Slider, PDP Flavor Slider, About Timeline) */
+.ss-grid-slider-title {
+  grid-area: span 1 / span 5 / span 1 / span 5;
+}
+
+/* Home 02 — Comparison Matrix Cell Alignments */
+.ss-fact-head-left {
+  align-self: end;
+}
+
+.ss-fact-head-logo {
+  place-self: center;
+}
+
+.ss-fact-head-right {
+  place-self: end center;
+}
+
+.ss-fact-cell-center {
+  align-self: center;
+}
+
+.ss-fact-cell-stretch {
+  align-self: stretch;
+}
+
+/* About 01 — Section 2: Dark Brown Story Card Grid */
+.ss-grid-about-intro-h2 {
+  grid-area: 1 / 1 / 2 / 7;
+}
+
+.ss-grid-about-intro-p {
+  grid-area: 2 / 7 / 3 / 11;
+}
+
+/* Blog Article — Related Articles Header */
+.ss-grid-blog-related {
+  grid-area: 1 / 1 / 2 / 8;
+}
+
+@media screen and (min-width: 1920px) {
+  .ss-grid-home-hand-can {
+    grid-area: 1 / 6 / 2 / 10;
+  }
+
+  .ss-grid-about-intro-h2,
+  .ss-grid-blog-related {
+    grid-area: 1 / 1 / 2 / 6;
+  }
+}
+
+@media screen and (max-width: 991px) {
+
+  .ss-grid-home-intro,
+  .ss-grid-home02-intro {
+    grid-area: 1 / 1 / 2 / 10;
+  }
+
+  .ss-grid-home-reviews,
+  .ss-grid-home-marquee-title {
+    grid-area: 1 / 3 / 2 / 8;
+  }
+
+  .ss-grid-home-hand-can {
+    grid-area: 1 / 4 / 2 / 9;
+  }
+
+  .ss-grid-blog-related {
+    grid-area: 1 / 1 / 2 / 6;
+  }
+
+  .ss-grid-home-products-cta,
+  .ss-grid-home-marquee-social {
+    justify-self: start;
+    grid-area: auto;
+  }
+}
+
+@media screen and (max-width: 767px) {
+
+  .ss-grid-home-intro,
+  .ss-grid-home-products-title,
+  .ss-grid-home-reviews,
+  .ss-grid-home-marquee-title,
+  .ss-grid-home02-intro,
+  .ss-grid-slider-title,
+  .ss-grid-about-intro-h2 {
+    grid-area: 1 / 2 / 2 / 9;
+  }
+
+  .ss-grid-home-hand-can {
+    grid-area: 1 / 2 / 2 / 6;
+  }
+
+  .ss-grid-about-intro-p {
+    grid-area: 1 / 1 / 2 / 8;
+  }
+
+  .ss-grid-blog-related {
+    grid-area: 1 / 1 / 2 / 7;
+  }
+}
+
+@media screen and (max-width: 479px) {
+
+  .ss-grid-home-intro,
+  .ss-grid-home-products-title,
+  .ss-grid-home-reviews,
+  .ss-grid-home-marquee-title,
+  .ss-grid-home02-intro,
+  .ss-grid-slider-title,
+  .ss-grid-about-intro-h2 {
+    grid-area: 1 / 2 / 2 / 12;
+  }
+
+  .ss-grid-home-hand-can {
+    grid-area: 1 / 1 / 2 / 4;
+  }
+
+  .ss-grid-about-intro-p {
+    grid-area: 1 / 1 / 2 / 11;
+  }
+
+  /* Keep top-right hero coffee bean clear of mobile cart icon */
+  .coffee-bean-contaner.home._05 {
+    top: 13%;
+    right: 8%;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Navigation Dropdown & Mobile Menu Open States
+   -------------------------------------------------------------------------- */
+.navigation-dropdown-toggle {
+  cursor: pointer;
+  user-select: none;
+  border: none;
+}
+
+.navigation-dropdown-toggle .dropdown-arrow {
+  transition: transform 0.25s ease;
+}
+
+.navigation-dropdown-toggle.w--open .dropdown-arrow {
+  transform: rotate(180deg);
+}
+
+.navigation-dropdown-list.w-dropdown-list {
+  display: none;
+}
+
+.navigation-dropdown-list.w-dropdown-list.w--open {
+  display: block;
+  opacity: 1;
+  animation: ssDropdownIn 0.22s ease forwards;
+}
+
+@keyframes ssDropdownIn {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mobile menu hamburger icon (WCAG 44x44px tap target + reliable touch) */
+.menu-button-02 {
+  cursor: pointer;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  min-width: 44px;
+  min-height: 44px;
+  position: relative;
+  z-index: 25;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media screen and (max-width: 991px) {
+  .menu-button-02 {
+    display: inline-flex;
+  }
+
+  .button-container.display-none-tablet {
+    display: none !important;
+  }
+
+  .navigation-menu-large.w-nav-menu {
+    display: none;
+  }
+
+  .navigation-menu-large.w-nav-menu.ss-mobile-open {
+    display: block;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 999;
+    animation: ssDropdownIn 0.24s ease forwards;
+  }
+
+  .navigation-menu-large.w-nav-menu.ss-mobile-open .navigation-dropdown-list.w-dropdown-list.w--open {
+    position: static;
+    display: block;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Cart Right Sidebar Drawer
+   -------------------------------------------------------------------------- */
+.cart-button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.cart-wrapper.ss-cart-open {
+  display: flex !important;
+  opacity: 1;
+  background-color: rgba(25, 14, 10, 0.52);
+  animation: ssFadeBackdrop 0.25s ease forwards;
+}
+
+.cart-wrapper.ss-cart-open .cart-container {
+  animation: ssSlideCartIn 0.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.cart-form-wrapper {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+}
+
+.w-commerce-commercecartform {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+}
+
+.w-commerce-commercecartlist.cart-list {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.checkout-actions {
+  width: 100%;
+}
+
+.checkout-button-02 {
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #422922;
+  cursor: pointer;
+}
+
+@keyframes ssFadeBackdrop {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes ssSlideCartIn {
+  from {
+    transform: translateX(100%);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}
+
+.close-button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease;
+}
+
+.close-button:hover {
+  background-color: rgba(254, 254, 232, 0.14);
+}
+
+.cart-x-icon path,
+.cart-x-icon polygon {
+  fill: #fefee8;
+}
+
+.remove-button-wrapper {
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  text-align: left;
+}
+
+/* Local checkout confirmation inside cart drawer */
+.ss-checkout-panel {
+  padding: 2rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  color: #422922;
+}
+
+.ss-checkout-summary {
+  background-color: #f9f0e3;
+  border: 1px solid #e0c699;
+  border-radius: 10px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.ss-checkout-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.95rem;
+}
+
+.ss-checkout-total {
+  border-top: 1px solid #42292233;
+  padding-top: 0.75rem;
+  margin-top: 0.25rem;
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.ss-checkout-success {
+  background-color: #fefee8;
+  border: 1px solid #422922;
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.ss-checkout-order-id {
+  font-family: "Yusuke Din", Arial, sans-serif;
+  font-size: 1.4rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #422922;
+}
+
+/* --------------------------------------------------------------------------
+   Section 2 — AS SEEN IN Vertical Press Logo Slot Ticker
+   -------------------------------------------------------------------------- */
+@keyframes ssLogoSlotVertical {
+
+  0%,
+  36% {
+    transform: translate3d(0, 0%, 0);
+  }
+
+  46%,
+  84% {
+    transform: translate3d(0, -33.3333%, 0);
+  }
+
+  94%,
+  100% {
+    transform: translate3d(0, -66.6666%, 0);
+  }
+}
+
+.logo-grid-track.ss-logo-ticker {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: ssLogoSlotVertical 8s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+
+.logo-grid-track.ss-logo-ticker.ss-delay-1 {
+  animation-delay: 0.4s;
+}
+
+.logo-grid-track.ss-logo-ticker.ss-delay-2 {
+  animation-delay: 0.9s;
+}
+
+.logo-grid-track.ss-logo-ticker.ss-delay-3 {
+  animation-delay: 1.4s;
+}
+
+.logo-grid-track.ss-logo-ticker .logo-grid-image {
+  height: 4rem;
+  min-height: 4rem;
+  padding: 0.35rem 0;
+  box-sizing: border-box;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Horizontal Infinite Marquees (Edge-to-Edge Zero Blank Gap)
+   -------------------------------------------------------------------------- */
+@keyframes ssMarqueeLeft {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.marquee-main-content-contain.press,
+.marquee-main-content-contain.product-page {
+  width: 100%;
+  justify-content: flex-start;
+  overflow: hidden;
+}
+
+.marquee-horizontal-wrap.ss-marquee-track {
+  display: flex;
+  flex-shrink: 0;
+  justify-content: flex-start;
+  margin-left: 0;
+  margin-right: 0;
+  overflow: visible;
+  width: max-content;
+  will-change: transform;
+  animation: ssMarqueeLeft 34s linear infinite;
+}
+
+.marquee-horizontal-wrap.ss-marquee-track:hover {
+  animation-play-state: paused;
+}
+
+.marquee-horizontal-wrap.ss-pdp-text-marquee {
+  display: flex;
+  flex-shrink: 0;
+  justify-content: flex-start;
+  margin-left: 0;
+  margin-right: 0;
+  overflow: visible;
+  width: max-content;
+  will-change: transform;
+  animation: ssMarqueeLeft 26s linear infinite;
+}
+
+.marquee-horizontal-panel-alternate-01 {
+  justify-content: flex-start;
+  flex-shrink: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Interactive Horizontal Sliders & Review Card Baseline Alignment
+   -------------------------------------------------------------------------- */
+.ss-slider-track {
+  display: flex;
+  flex-wrap: nowrap;
+  transition: transform 0.5s cubic-bezier(0.25, 0.8, 0.25, 1);
+  will-change: transform;
+}
+
+.ss-slider-slide {
+  flex: 0 0 100%;
+  width: 100%;
+  min-width: 100%;
+  box-sizing: border-box;
+}
+
+.review-slide-inner-content {
+  justify-content: space-between;
+}
+
+.review-slide-inner {
+  width: 100%;
+}
+
+.testimonial-arrow,
+.flavor-slider-arrow-left,
+.flavor-slider-arrow-right,
+.review-prev,
+.review-next,
+.timeline-arrow,
+.timeline-right-arrow {
+  cursor: pointer;
+  user-select: none;
+  border: none;
+}
+
+/* Ensure testimonial / flavor / timeline masks work smoothly with flex track */
+.testimonial-mask-overflow.w-slider-mask,
+.flavor-slide-mask.w-slider-mask,
+.review-slider-mask.w-slider-mask {
+  white-space: normal;
+}
+
+/* --------------------------------------------------------------------------
+   FAQ Accordions
+   -------------------------------------------------------------------------- */
+.faq-question.w-dropdown-toggle {
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: none;
+  background: transparent;
+}
+
+.faq-arrow-wrapper {
+  transition: transform 0.28s ease;
+  flex-shrink: 0;
+}
+
+.faq-question.w--open .faq-arrow-wrapper {
+  transform: rotate(180deg);
+}
+
+.faq-answer.w-dropdown-list {
+  display: block;
+  position: static;
+  overflow: hidden;
+  max-height: 0;
+  opacity: 0;
+  transition: max-height 0.32s ease, opacity 0.25s ease;
+}
+
+.faq-answer.w-dropdown-list.w--open {
+  max-height: 500px;
+  opacity: 1;
+}
+
+/* --------------------------------------------------------------------------
+   PDP Tabs (Buy Now / Find in Stores)
+   -------------------------------------------------------------------------- */
+.tab-link-product-page {
+  cursor: pointer;
+  border: none;
+  background: transparent;
+}
+
+.tabs-content.w-tab-pane {
+  display: none;
+}
+
+.tabs-content.w-tab-pane.w--tab-active {
+  display: block;
+}
+
+/* Contact & Password form status states */
+.success-message.w-form-done.ss-show,
+.error-message.w-form-fail.ss-show,
+.w-password-page.w-form-fail.ss-show {
+  display: block;
+}
+
+/* --------------------------------------------------------------------------
+   Password Field Toggle (/401)
+   -------------------------------------------------------------------------- */
+.ss-password-field-wrap {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.ss-password-field-wrap input {
+  width: 100%;
+  padding-right: 4rem;
+}
+
+.ss-password-toggle {
+  position: absolute;
+  right: 0.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  color: #422922;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.35rem 0.5rem;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.ss-password-toggle:hover {
+  background-color: #f9f0e3;
+}
+
+/* --------------------------------------------------------------------------
+   Brand-Matched Cookie Consent Banner (ESS Privacy Standard)
+   -------------------------------------------------------------------------- */
+.ss-cookie-banner {
+  position: fixed;
+  bottom: 1.25rem;
+  left: 1.25rem;
+  right: 1.25rem;
+  max-width: 34rem;
+  z-index: 950;
+  background-color: #422922;
+  color: #fefee8;
+  border: 1px solid #e0c69955;
+  border-radius: 14px;
+  padding: 1.2rem 1.35rem;
+  box-shadow: 0 18px 42px rgba(40, 20, 14, 0.28);
+  font-family: Manrope, sans-serif;
+}
+
+.ss-cookie-title {
+  font-family: "Yusuke Din", Arial, sans-serif;
+  font-size: 1.35rem;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  margin: 0 0 0.35rem;
+  color: #fefee8;
+}
+
+.ss-cookie-text {
+  font-size: 0.875rem;
+  line-height: 1.45;
+  margin: 0 0 0.9rem;
+  color: #f9f0e3;
+  font-weight: 400;
+}
+
+.ss-cookie-text a {
+  color: #e0c699;
+  text-decoration: underline;
+}
+
+.ss-cookie-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.ss-cookie-btn {
+  border-radius: 100px;
+  padding: 0.5rem 1rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid #fefee8;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.ss-cookie-btn-primary {
+  background-color: #fefee8;
+  color: #422922;
+}
+
+.ss-cookie-btn-primary:hover {
+  background-color: #e0c699;
+  border-color: #e0c699;
+}
+
+.ss-cookie-btn-secondary {
+  background-color: transparent;
+  color: #fefee8;
+}
+
+.ss-cookie-btn-secondary:hover {
+  background-color: #fefee81f;
+}
+
+.ss-cookie-prefs {
+  margin: 0.75rem 0 0.9rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #fefee826;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.ss-cookie-toggle-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.85rem;
+}
+
+/* Footer legal links row */
+.ss-footer-legal-links {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 0.35rem;
+}
+
+.ss-footer-legal-links a {
+  color: #fefee8cc;
+  font-size: 0.8rem;
+  text-decoration: underline;
+}
+
+.ss-footer-legal-links a:hover {
+  color: #e0c699;
+}
+
+/* Crisp centered social icon sizing (Instagram, Facebook, YouTube, X) — override base filter: invert() */
+.social-link .social-icon-02 {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+  display: block;
+  filter: none !important;
+  opacity: 1;
+}
+
+/* ==========================================================================
+   Intro Splash Overlay (Eats nRoots™ Logo Curtain on Fresh Page Load)
+   ========================================================================== */
+.ss-intro-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 50% 46%, #fffef5 0%, #fefee8 56%, #f4ead6 100%);
+  cursor: pointer;
+  transition: transform 0.62s cubic-bezier(0.76, 0, 0.24, 1), opacity 0.45s ease;
+  will-change: transform, opacity;
+}
+
+.ss-intro-overlay.ss-intro-exiting {
+  transform: translateY(-100%);
+  opacity: 0.96;
+  pointer-events: none;
+}
+
+.ss-intro-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.15rem;
+  padding: 2rem;
+  text-align: center;
+}
+
+.ss-intro-logo {
+  width: clamp(185px, 28vw, 290px);
+  height: auto;
+  object-fit: contain;
+  display: block;
+  animation: ssIntroLogoIn 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.ss-intro-tagline {
+  font-family: Manrope, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(66, 41, 34, 0.72);
+  opacity: 0;
+  animation: ssIntroFadeUp 0.45s ease 0.22s forwards;
+}
+
+.ss-intro-bar {
+  width: 120px;
+  height: 2px;
+  border-radius: 999px;
+  background-color: rgba(66, 41, 34, 0.14);
+  overflow: hidden;
+  margin-top: 0.25rem;
+}
+
+.ss-intro-bar-fill {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, #243918 0%, #c65d28 100%);
+  transform-origin: left center;
+  transform: scaleX(0);
+  animation: ssIntroProgress 1.05s cubic-bezier(0.4, 0, 0.2, 1) 0.1s forwards;
+}
+
+@keyframes ssIntroLogoIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes ssIntroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes ssIntroProgress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+/* Reduced-motion global respect */
+@media (prefers-reduced-motion: reduce) {
+
+  .logo-grid-track.ss-logo-ticker,
+  .marquee-horizontal-wrap.ss-marquee-track,
+  .marquee-horizontal-wrap.ss-pdp-text-marquee {
+    animation: none;
+  }
+
+  .ss-slider-track {
+    transition: none;
+  }
+}
